@@ -1,0 +1,2 @@
+# Basic-E-commerce-Website-Development-with-WordPress-WooCommerce
+Developed a clean and reliable e-commerce website using WordPress and WooCommerce,focused on simplicity, usability and performance.The site includes product management,secure checkout and responsive design,allowing the business owner to manage products, orders and content easily.Built with SEO fundamentals and scalability in mind for future growth.
